@@ -13,4 +13,6 @@ In my experiments, I used binary features from move pure cell positions and 2x1 
 
 To learn a linear approximation I sampled self-play games with existing value approximator V and updated weights of V to minimize the difference between V(s_t) and V(s_t+1). Given that (end_game_state) = (+/- 1).  To speed up learning I first trained net on endgame positions only to predict +/- 1 and only than sampled games with V. 
 
-Trained net for 400 epochs with SGD before resampling games with updated weights. 
+Trained net for 400 epochs with SGD before resampling games with updated weights. To sample games used e-greedy policy with e=0.1
+
+Training converged is some sense, but net didn't show to learn meaningful weights or play better than simple cell counting strategy. 
