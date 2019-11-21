@@ -1,6 +1,6 @@
 # Rules of the Virus Game
 
-1. The game is played between two players on an empty 9x9 board. One player plays with **Blue** viruses and the other with **Red**.
+1. The game is played between two players on an empty 8x8 board. One player plays with **Blue** viruses and the other with **Red**.
 2. **Blue** makes the first move, after which **Red** and **Blue** alternate.
 3. Each move consists of three separate consecutive moves. We will call them "steps".
 4. A step can only be made on accessible cell that is empty or contains enemies virus. 
